@@ -28,8 +28,10 @@ if user_name=="pruthvi" and pin==1234:
                 print("Insufficient Funds...")
         elif choice==4:
             print("Thank Your for using our ATM Services")
+            print("Please Visit our ATM again")
             break
         else:
             print("Invalid Choice...please chooose (1-4)")
 else:
     print("Authentication failed...Invalid username or pin")
+    print("Please check your login detailes")
